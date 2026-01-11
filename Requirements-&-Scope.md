@@ -30,16 +30,35 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Draft_
     - Only owners can edit their content; only published games can be publicly played.
 
 ## Key user stories
-- As a **TBD**, I want **TBD**, so that **TBD**.
-- As a **TBD**, I want **TBD**, so that **TBD**.
+- As a **game creator**, I want **to create and publish a custom TCG**, so that **other users can view and play it**.
+- As a **game creator**, I want **to design custom cards with stats and images**, so that **I can test unique mechanics**.
+- As a **player**, I want **to generate a deck and play against an AI opponent**, so that **I can quickly playtest a game without waiting for other opponents**.
+- As a **user**, I want **to browse published games in a Portal**, so that **I can discover and try new TCGs**.
 
 ## Scope
 ### In-scope (this term)
-- TBD
+- Web-based application (Next.js frontend + backend services)
+- User authentication and authorization
+- Game CRUD (create, edit, publish, delete)
+- Card authoring and management
+- Automatic deck generation
+- Single-player gameplay vs AI
+- Basic game engine enforcing turn order, legality, and win conditions
+- Match logging and persistence
 
 ### Out-of-scope
-- TBD
+- Real-time multiplayer (player vs player)
+- Advanced AI or learning-based opponents
+- Card trading or in-game economy
+- Monetization features
+- Mobile-native apps
+- Complex scripting or fully custom rule engines
+- Advanced moderation or reporting systems
 
 ## Project risks (high-level)
-- Risk: TBD → Mitigation: see [Risk Register & Mitigations](<Risk Register & Mitigations>)
+- **Risk:** Game engine complexity exceeds MVP timeline → **Mitigation:** Limit rules to defined started ruleset; advanced mechanics deferred.
+- **Risk:** Database schema changes disrupt development → **Mitigation:** Lock the ERD early and use migrations and seed scripts.
+- **Risk:** UI complexity slows progress → **Mitigation:** Prioritize core workflows before any visual polish.
+- **Risk:** Supabase dependency issues (limits, outages) → **Mitigation:** Keep schema portable; maintaining local development fallback
+see [Risk Register & Mitigations](<Risk Register & Mitigations>)
 
