@@ -27,7 +27,7 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-11 | Status: Completed_
 - Limited UI validation and visual polish.
 - No AI opponent at this stage.
 
-### Milestone 2 — TBD (Target: 2026-03-08)
+### Milestone 2 — Gameplay & AI Playtesting (MVP Complete) (Target: 2026-03-08)
 **What’s new**
 - Automatic deck generation based on game rules
 - Match engine enforcing turn order and win conditions
