@@ -60,5 +60,6 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Draft_
 - **Risk:** Database schema changes disrupt development → **Mitigation:** Lock the ERD early and use migrations and seed scripts.
 - **Risk:** UI complexity slows progress → **Mitigation:** Prioritize core workflows before any visual polish.
 - **Risk:** Supabase dependency issues (limits, outages) → **Mitigation:** Keep schema portable; maintaining local development fallback
+
 see [Risk Register & Mitigations](<Risk Register & Mitigations>)
 
