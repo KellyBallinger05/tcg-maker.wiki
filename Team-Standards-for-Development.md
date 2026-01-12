@@ -11,11 +11,11 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Draft_
 - Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
 
 ## Coding Standards
-- Languages & style guides: TypeScript for app code, utilizing Next.js and React conventions. Naming is of course in camelCase for variables and functions, PascalCase for components and snake_case for constants.
-- Formatting: Prettier as the formatter as decided during our first quarter, format-on-save. Prefer small readable functions over large, behemoth files and line length should be reasonable under Prettier defaults.
-- Linting: ESLint is the obvious choice for us with Next.js recommendations. PRs should not have any new lint warnings or errors and lint rules should absolutely not be disabled unless justified for one reason or another.
-- Commenting & documentation: Comment with a why or intention based on code another team member couldn't immediately understand. Short doc comments for any shared utilities multiple people will touch, including game engine and rules code. Also, keep the wiki updated of course if workflows do change.
-- Static analysis: Type checking must pass and unsafe type assertions must be avoided including any supabase generated types. Server secrets must NOT be referenced in client components.
+- **Languages & style guides**: TypeScript for app code, utilizing Next.js and React conventions. Naming is of course in camelCase for variables and functions, PascalCase for components and snake_case for constants.
+- **Formatting**: Prettier as the formatter as decided during our first quarter, format-on-save. Prefer small readable functions over large, behemoth files and line length should be reasonable under Prettier defaults.
+- **Linting**: ESLint is the obvious choice for us with Next.js recommendations. PRs should not have any new lint warnings or errors and lint rules should absolutely not be disabled unless justified for one reason or another.
+- **Commenting & documentation**: Comment with a why or intention based on code another team member couldn't immediately understand. Short doc comments for any shared utilities multiple people will touch, including game engine and rules code. Also, keep the wiki updated of course if workflows do change.
+- **Static analysis**: Type checking must pass and unsafe type assertions must be avoided including any supabase generated types. Server secrets must NOT be referenced in client components.
 
 ## Testing Plan & How to Run Tests
 ### What we test
