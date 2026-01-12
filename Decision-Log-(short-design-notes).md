@@ -6,8 +6,6 @@ _Owner: Kelly Ballinger, Avery Smith, Sasan Pourassef, Jazzmyne Nixon | Last upd
 
 ## Decision entries
 
-## Entries
-
 ### Entry 1
 - **Date:** 2026-01-11
 - **Owner:** @Sasan
