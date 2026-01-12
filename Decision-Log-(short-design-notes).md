@@ -15,3 +15,12 @@ _Owner: Kelly Ballinger, Avery Smith, Sasan Pourassef, Jazzmyne Nixon | Last upd
 - **Why:** I found that the wiki is better for evolving, high-level project info, while the repo `/docs` folder is better for any technical artifacts that live with code (ERD, ADRs, API specs).
 - **Consequences:** The team needs to keep links between the wiki and repo documents up to date.
 
+- **Date:** 2026-01-11
+- **Owner:** Kelly Ballinger
+- **Question:** What branching workflow will we use?
+- **Options considered:** A) Direct commits to main, B) Trunk-based with feature branches + PR review, C) Full GitFlow with release branches
+- **Decision:** B) Feature branches and PR review into main
+- **Why:** This better balances development safety and simplicity, avoids destabilizing our main branch and also keeps a low overhead for our class timeline.
+- **Consequences:** PR reviews are required which has already been decided upon. Merges in this case, should not happen without passing any necessary checks and at least on approval.
+
+
