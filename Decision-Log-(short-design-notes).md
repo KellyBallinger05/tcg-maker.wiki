@@ -6,7 +6,9 @@ _Owner: Kelly Ballinger, Avery Smith, Sasan Pourassef, Jazzmyne Nixon | Last upd
 
 ## Decision entries
 
-### Entries
+## Entries
+
+### Entry 1
 - **Date:** 2026-01-11
 - **Owner:** @Sasan
 - **Question:** How will we structure project documentation?
@@ -15,6 +17,7 @@ _Owner: Kelly Ballinger, Avery Smith, Sasan Pourassef, Jazzmyne Nixon | Last upd
 - **Why:** I found that the wiki is better for evolving, high-level project info, while the repo `/docs` folder is better for any technical artifacts that live with code (ERD, ADRs, API specs).
 - **Consequences:** The team needs to keep links between the wiki and repo documents up to date.
 
+### Entry 2
 - **Date:** 2026-01-11
 - **Owner:** Kelly Ballinger
 - **Question:** What branching workflow will we use?
