@@ -27,7 +27,7 @@ npm install
 ## Environment variables
 - NEXT_PUBLIC_SUPABASE_URL = Supabase project URL
 - NEXT_PUBLIC_SUPABASE_ANON_KEY = Supabase anon public API key
-- (optional) SUPABASE_SERVICE_ROLE_KEY = Server-only key (server-only if we ever need it
+- (optional) SUPABASE_SERVICE_ROLE_KEY = Server-only key (server-only if we ever need it)
 
 ## Run locally
 ```bash
