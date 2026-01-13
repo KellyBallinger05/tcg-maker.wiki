@@ -12,21 +12,22 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 5. Run tests
 
 ## Prerequisites
-- Runtime(s): TBD
-- Package manager(s): TBD
-- Database(s): TBD
-- Tooling (Docker/Make/etc.): TBD
+- Runtime(s): Node.js (LTS recommended)
+- Package manager(s): npm
+- Database(s): Supabase (Postgres)
+- Tooling (Docker/Make/etc.): Git, Supabase account
 
 ## Clone and setup
 ```bash
-git clone TBD
-cd TBD
-TBD
+git clone https://github.com/KellyBallinger05/tcg-maker
+cd tcg-maker/web
+npm install
 ```
 
 ## Environment variables
-- `TBD` = TBD
-- `TBD` = TBD
+- NEXT_PUBLIC_SUPABASE_URL = Supabase project URL
+- NEXT_PUBLIC_SUPABASE_ANON_KEY = Supabase anon public API key
+- (optional) SUPABASE_SERVICE_ROLE_KEY = Server-only key (server-only if we ever need it
 
 ## Run locally
 ```bash
@@ -34,14 +35,14 @@ TBD
 TBD
 
 # run app
-TBD
+npm run dev
 ```
 
 ## Repo layout (conventions)
-- `/src`: TBD
-- `/docs`: TBD
-- `/scripts`: TBD
-- `/infra`: TBD
+- All application code lives under web/
+- Static assets (including prototype data) live under web/public
+- Shared docs (if any) may live in top-level or in a docs/ folder later
+
 
 ## Wiki editing workflow (optional but recommended)
 - Decide whether edits happen in GitHub UI or via a local git workflow.
