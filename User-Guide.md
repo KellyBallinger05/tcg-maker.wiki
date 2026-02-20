@@ -1,4 +1,4 @@
-_Owner: Kelly Ballinger | Last updated: 2026-01-10 | Status: Draft_
+_Owner: Kelly Ballinger | Last updated: 2026-02-19| Status: Draft_
 
 # User Guide
 
@@ -27,6 +27,10 @@ This guide explains how to use the web app to sign in, create a game, and create
 * Click the link to return to TCG Maker and complete sign-in.
 
 * The magic link may expire after a short time. If it fails, request a new one.
+
+### Sign in alternative method (GitHub)
+
+* We have now implemented OAuth with GitHub, meaning if you have a GitHub account, you can now use it to sign in! Simply follow the on screen prompts following deciding to login with GitHub.
 
 ## Key workflows
 
@@ -69,6 +73,32 @@ This guide explains how to use the web app to sign in, create a game, and create
 * View the list of cards associated with that game.
 
 * Click a card (if supported) to see more details.
+
+### Edit a card
+
+* Sign in.
+
+* Open My Cards and select a card.
+
+* Click on the Edit action button.
+
+* Edit your card in any way you see fit.
+
+* Click save changes.
+
+### Create a deck
+
+* Sign in.
+
+* Open Decks.
+
+* Click on + New deck.
+
+* Choose your game and name your deck.
+
+* Click on Open Builder.
+
+* Add cards from the game to the deck using the UI.
 
 ## Troubleshooting
 
