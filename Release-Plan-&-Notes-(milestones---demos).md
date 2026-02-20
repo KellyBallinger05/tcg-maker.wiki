@@ -36,6 +36,15 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-11 | Status: Completed_
 - Improved UI feedback during gameplay
 - Authorization hardening (ownership enforcement)
 
+### Current Status (as of 2026-02-19)
+- Playtest page now somewhat usable with a sample dev deck
+- Action log implemented
+- End turn implemented, turn progression supported and showcased
+- Rule enforcement + edge case handling still being finalized
+- AI opponent still not complete, in the works
+- Automatic full deck generation based on game rules not yet complete
+- UI feedback and polish, as well as error states are still continuously ongoing.
+
 **How to try it**
 1. Log in and select a published game from the Portal.
 2. Click “Play” to generate a deck and start a match.
@@ -48,6 +57,7 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-11 | Status: Completed_
 - Gameplay visuals are functional but minimal.
 - Edge-case rule combinations may not be supported.
 - Performance tuning is ongoing.
+- Deck and rules edge cases may not behave consistently until enforcement is 100% complete
 
 ## Demo readiness checklist (per milestone)
 - [ ] Tests passing
