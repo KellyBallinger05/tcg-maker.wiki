@@ -54,6 +54,13 @@ _Owner: Sasan Pourassef | Last updated: 2026-03-09 | Status: Completed_
  - Authorization hardening is in place through next.js route guards, a hardened auth callback flow and corrected cookie handling along with GitHub OAuth sign in.
  - Studio now has a merged card detail and card edit flow with server side validation, redirects and cache revalidation along with RLS backed ownership checks.
 
+### How to try it
+ - Log in using Magic Link or GitHub
+ - Create custom and unique cards
+ - Create a deck in the deck builder page
+ - Playtest against the AI opponent in the playtest page
+ - Try different decks with different card categories and unique new cards
+
 **Known issues**
 - AI strategy is simplistic and non-competitive.
 - Gameplay visuals are functional but minimal.
