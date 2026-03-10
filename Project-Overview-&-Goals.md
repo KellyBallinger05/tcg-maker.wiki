@@ -1,4 +1,4 @@
-_Owner: Kelly Ballinger | Last updated: 2026-01-10 | Status: Draft_
+_Owner: Kelly Ballinger | Last updated: 2026-03-9 | Status: Draft_
 
 # Project Overview & Goals
 
@@ -33,11 +33,11 @@ TCG Maker addresses this by providing an online creation environment where games
 * Documentation-quality: the wiki explains setup, architecture, and security decisions well enough that a TA can understand and run the project.
 
 ## Short demo checklist
-- [ ] User can sign in via Supabase email magic link and successfully create a session
-- [ ] Signed-out users cannot access “My Games” / “My Cards” data
-- [ ] Signed-in user can create a game (scoped to their account)
-- [ ] Signed-in user can create cards for a selected game (scoped to their account)
-- [ ] User can view cards by game (and/or “My Cards”)
-- [ ] Basic validation + readable error messages exist for create flows
-- [ ] Wiki includes setup instructions, architecture overview, and database/security notes
+- [x] User can sign in via Supabase email magic link | GitHub | and successfully create a session
+- [x] Signed-out users cannot access “My Games” / “My Cards” data
+- [x] Signed-in user can create a game (scoped to their account)
+- [x] Signed-in user can create cards for a selected game (scoped to their account)
+- [x] User can view cards by game (and/or “My Cards”)
+- [x] Basic validation + readable error messages exist for create flows
+- [x] Wiki includes setup instructions, architecture overview, and database/security notes
 
