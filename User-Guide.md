@@ -2,6 +2,8 @@ _Owner: Kelly Ballinger | Last updated: 2026-03-09| Status: Draft_
 
 # User Guide
 
+[User Guide.pdf](https://github.com/user-attachments/files/25856732/User.Guide.pdf)
+
 ## Purpose
 This guide explains how to use the web app to sign in, create a game, and create cards for that game. It also includes common troubleshooting steps for typical issues during use.
 
