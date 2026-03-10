@@ -70,7 +70,6 @@ _Owner: Sasan Pourassef | Last updated: 2026-03-09 | Status: Completed_
 
 ## Demo readiness checklist (per milestone)
 - [x] Tests passing
-- [x] Demo script updated: [Demo Scripts](<Demo Scripts>)
 - [x] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
 - [x] Demo data is manipulatable
 - [x] Known issues are reviewed and communicated
