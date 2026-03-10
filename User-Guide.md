@@ -1,4 +1,4 @@
-_Owner: Kelly Ballinger | Last updated: 2026-02-19| Status: Draft_
+_Owner: Kelly Ballinger | Last updated: 2026-03-09| Status: Draft_
 
 # User Guide
 
@@ -99,6 +99,20 @@ This guide explains how to use the web app to sign in, create a game, and create
 * Click on Open Builder.
 
 * Add cards from the game to the deck using the UI.
+
+# Playtesting
+
+* Click on Playtest
+
+* Click on Go To Decks
+
+* Make a new deck at the bottom of the page
+
+* Name your deck and create your deck
+
+* Click on playtest on your newly created deck
+
+* Complete and interact with the gameplay flow
 
 ## Troubleshooting
 
