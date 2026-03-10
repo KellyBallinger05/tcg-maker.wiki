@@ -31,7 +31,6 @@ npm install
 
 ## Run locally
 '''bash
-# run app
 npm run dev
 ```
 
