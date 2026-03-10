@@ -98,7 +98,6 @@ flowchart TD
     API_RLS[Row-Level Security] --> DB
 
     UI --> ST[Supabase Storage]
-
 ```
 
 ### Authorization and ownership enforcement
@@ -115,6 +114,7 @@ flowchart TD
 
     RLS -->|Owner| OK[Allow Read / Update]
     RLS -->|Not Owner| NF[Return Not Found / Deny Access]
+```
 
 ## Notes for diagrams, images, and rich docs
 - Diagram Key:
