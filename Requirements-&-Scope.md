@@ -1,4 +1,4 @@
-_Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Completed_
+_Owner: Sasan Pourassef | Last updated: 2026-03-09 | Status: Completed_
 
 # Requirements & Scope
 
@@ -9,30 +9,35 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Completed_
 1. Users can register, log in, and authenticate using account-based access.
 2. Authenticated users can create, edit, publish, and delete their own TCG games.
 3. Users can author custom cards with images, stats, and rules text.
-4. Published games will appear in a public Portal that can be viewed by all users.
-5. Users can generate playable decks automatically based on game rules.
-6. Users can play a match against an AI opponent that follows the defined TCG rules.
-7. Matches end when a win condition is met or the time limit is reached, and the results are logged.
+4. Published games appear in a public Portal that can be viewed by all users.
+5. Users can create decks and launch playtest using saved user-created decks loaded from Supabase.
+6. Users can play a match against a minimal AI opponent for solo testing.
+7. The playtest engine enforces core turn flow, actions, combat, and win conditions.
+8. Gameplay actions are shown in a shared action log during playtesting.
 
 ### Non-functional requirements (metrics)
 - Responsiveness:
-    - Portal page opens/loads within 2 seconds.
-    - Game actions (play card, end turn) resolve in under 300ms.
+    - Portal page target load time: within 2 seconds.
+    - Common gameplay actions such as drawing, playing a card, and ending a turn should feel near-immediate during demos.
 
 - Reliability:
-    - Core CRUD and gameplay features keep >= 99% uptime during development demos.
-    - No data loss during normal create/edit/publish flows.
+    - Core CRUD, authentication, and Alpha playtest flows should remain stable during development demos.
+    - No data loss should occur during normal create/edit/publish/update flows.
+
 - Scale / projected users:
     - Designed to support around 50-200 concurrent users and over 1,000 games/cards in the database.
+
 - Security baseline:
     - Account authentication via Supabase Auth
-    - Row-Level Security to enforce the ownership of games, cards, and decks.
-    - Only owners can edit their content; only published games can be publicly played.
+    - Route guards protect Studio routes for signed-out users
+    - Row-Level Security enforces ownership of games and cards
+    - Only owners can edit their content; unauthorized access should behave like “not found” where applicable
 
 ## Key user stories
-- As a **game creator**, I want **to create and publish a custom TCG**, so that **other users can view and play it**.
-- As a **game creator**, I want **to design custom cards with stats and images**, so that **I can test unique mechanics**.
-- As a **player**, I want **to generate a deck and play against an AI opponent**, so that **I can quickly playtest a game without waiting for other opponents**.
+- As a **game creator**, I want **to create and publish a custom TCG**, so that **other users can view and try it**.
+- As a **game creator**, I want **to design custom cards with stats, rules text, and images**, so that **I can test unique mechanics**.
+- As a **user**, I want **to build a deck and launch playtest using saved deck data**, so that **I can test my cards in gameplay**.
+- As a **player**, I want **to play against a simple AI opponent**, so that **I can quickly solo test a game without waiting for another player**.
 - As a **user**, I want **to browse published games in a Portal**, so that **I can discover and try new TCGs**.
 
 ## Scope
@@ -41,10 +46,12 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Completed_
 - User authentication and authorization
 - Game CRUD (create, edit, publish, delete)
 - Card authoring and management
-- Automatic deck generation
-- Single-player gameplay vs AI
-- Basic game engine enforcing turn order, legality, and win conditions
-- Match logging and persistence
+- Card detail and edit flow
+- Deck creation and saved deck loading for playtest
+- Single-player gameplay vs a minimal AI opponent
+- Basic game engine enforcing turn order, legality, combat flow, and win conditions
+- Shared gameplay/action log during playtesting
+- Ownership enforcement through route guards and RLS
 
 ### Out-of-scope
 - Real-time multiplayer (player vs player)
@@ -54,12 +61,15 @@ _Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Completed_
 - Mobile-native apps
 - Complex scripting or fully custom rule engines
 - Advanced moderation or reporting systems
+- Automatic deck generation from arbitrary game rules, unless explicitly completed in a later milestone
+- Persistent match history / full results logging, unless explicitly completed in a later milestone
 
 ## Project risks (high-level)
-- **Risk:** Game engine complexity exceeds MVP timeline → **Mitigation:** Limit rules to defined started ruleset; advanced mechanics deferred.
-- **Risk:** Database schema changes disrupt development → **Mitigation:** Lock the ERD early and use migrations and seed scripts.
-- **Risk:** UI complexity slows progress → **Mitigation:** Prioritize core workflows before any visual polish.
-- **Risk:** Supabase dependency issues (limits, outages) → **Mitigation:** Keep schema portable; maintaining local development fallback
+- **Risk:** Game engine complexity exceeds MVP timeline -> **Mitigation:** Limit gameplay to a defined Alpha ruleset and defer advanced mechanics.
+- **Risk:** Scope language drifts beyond what is actually merged -> **Mitigation:** Keep the wiki aligned with merged PRs and clearly separate current Alpha features from future goals.
+- **Risk:** Database schema or access-control changes disrupt development -> **Mitigation:** Review schema and policy changes carefully and continue enforcing ownership at the backend.
+- **Risk:** UI/UX polish lags behind core functionality -> **Mitigation:** Prioritize stable creator workflows and playtest functionality before advanced polish.
+- **Risk:** AI behavior is too simplistic for realistic competitive testing -> **Mitigation:** Treat the AI as an Alpha playtest helper rather than a sophisticated opponent.
 
 see [Risk Register & Mitigations](<Risk Register & Mitigations>)
 
