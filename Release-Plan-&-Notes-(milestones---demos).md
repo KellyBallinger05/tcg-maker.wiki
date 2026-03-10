@@ -1,4 +1,4 @@
-_Owner: Sasan Pourassef | Last updated: 2026-02-19 | Status: Completed_
+_Owner: Sasan Pourassef | Last updated: 2026-03-09 | Status: Completed_
 
 # Release Plan & Notes (milestones/demos)
 
@@ -45,12 +45,14 @@ _Owner: Sasan Pourassef | Last updated: 2026-02-19 | Status: Completed_
 - Automatic full deck generation based on game rules not yet complete
 - UI feedback and polish, as well as error states are still continuously ongoing.
 
-**How to try it**
-1. Log in and select a published game from the Portal.
-2. Click “Play” to generate a deck and start a match.
-3. Play multiple turns against the AI opponent.
-4. End the match via win condition or timeout.
-5. Verify match results are saved and displayed.
+### Current Status (as of 2026-03-09) (Alpha)
+
+ - Core match engine for playtesting is merged including match state, decks, starting hands, reduce based actions, phase regression.
+ - A functional playtest page is merged, giving us a working Alpha playtest environment
+ - Playtest is now connected to saved user decks in Supabase, replacing hard coded only approach.
+ - A minimal AI opponent is now merged into main. The AI draws, plays cards and has its own unique zones while the actions it uses are written to the action log for solo playtesting. AI and player actions are now shared using the same functions so AI does not bypass gameplay logic.
+ - Authorization hardening is in place through next.js route guards, a hardened auth callback flow and corrected cookie handling along with GitHub OAuth sign in.
+ - Studio now has a merged card detail and card edit flow with server side validation, redirects and cache revalidation along with RLS backed ownership checks.
 
 **Known issues**
 - AI strategy is simplistic and non-competitive.
@@ -60,9 +62,9 @@ _Owner: Sasan Pourassef | Last updated: 2026-02-19 | Status: Completed_
 - Deck and rules edge cases may not behave consistently until enforcement is 100% complete
 
 ## Demo readiness checklist (per milestone)
-- [ ] Tests passing
-- [ ] Demo script updated: [Demo Scripts](<Demo Scripts>)
-- [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
-- [ ] Demo data has been seeded (users, games, cards)
-- [ ] Known issues are reviewed and communicated
+- [x] Tests passing
+- [x] Demo script updated: [Demo Scripts](<Demo Scripts>)
+- [x] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
+- [x] Demo data is manipulatable
+- [x] Known issues are reviewed and communicated
 
