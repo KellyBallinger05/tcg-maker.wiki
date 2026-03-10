@@ -26,9 +26,9 @@ TCG Maker addresses this by providing an online creation environment where games
 
 * Usable UX baseline: sign-in, navigation, forms, and error states are clear (no dead ends, confusing blank screens, or silent failures).
 
-* Data integrity: cards are always associated with the correct game and owner, and basic required fields are validated.
+* Data integrity: cards are always associated with the correct game and owner, and basic required fields are validated. Users can only view and edit their data.
 
-* Demo-ready build: the team can run a short demo from a fresh start (sign in → create game → create cards → view results) consistently.
+* Demo-ready build: the team can run a short demo from a fresh start (sign in → create game → create cards → view results) consistently. Following that, the team and or grader can playtest against the AI opponent in place.
 
 * Documentation-quality: the wiki explains setup, architecture, and security decisions well enough that a TA can understand and run the project.
 
