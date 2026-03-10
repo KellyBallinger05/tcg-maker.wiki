@@ -1,9 +1,9 @@
-_Owner: Sasan Pourassef | Last updated: 2026-01-10 | Status: Draft_
+_Owner: Sasan Pourassef | Last updated: 2026-03-09 | Status: Complete_
 
 # Team Standards for Development
 > This page discusses the working agreements, coding standards, testing practices, and release processes for the Online Trading Card Game Maker (OTCG Maker). These standards ensure consistency, quality, and accountability across the team as we move forward from design into implementation.
 
-## Team Communication Standards (461 policy summary)
+## Team Communication Standards (462 policy summary)
 - Primary channel: Discord, `#general` for main team communication
 - Response expectations:
     - Weekdays: Within 24 hours
@@ -67,15 +67,15 @@ npm run dev
 ```
 
 ## Branching & Release
-- Branch model (e.g., trunk-based or GitFlow): TBD
-- Branch naming: TBD
-- Versioning/tagging: TBD
+- Branch model (e.g., trunk-based or GitFlow): GitFlow - Alpha
+- Branch naming: Feature | Bug
+- Versioning/tagging: N/A ATM
 - Release checklist:
-  - [ ] Build passes
-  - [ ] Lint/format completed
-  - [ ] Test suite passes
-  - [ ] Demo script updated
-  - [ ] Release notes updated
+  - [x] Build passes
+  - [x] Lint/format completed
+  - [x] Test suite passes
+  - [x] Demo script updated
+  - [x] Release notes updated
 
 ## Coding Review
 - PR required: Yes (no direct pushes to `main`)
