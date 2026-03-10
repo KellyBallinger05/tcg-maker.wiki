@@ -30,7 +30,7 @@ npm install
 - (optional) SUPABASE_SERVICE_ROLE_KEY = Server-only key (server-only if we ever need it)
 
 ## Run locally
-'''bash
+```bash
 npm run dev
 ```
 
