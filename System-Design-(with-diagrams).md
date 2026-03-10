@@ -1,4 +1,4 @@
-_Owner: Sasan Pourassef | Last updated: 2026-01-11 | Status: Completed_
+_Owner: Sasan Pourassef | Last updated: 2026-03-09 | Status: Completed_
 
 # System Design (with diagrams)
 
@@ -64,11 +64,59 @@ flowchart LR
 ```
 
 ## Key assumptions
-  - The MVP supports single-player gameplay vs AI only
+  - The Alpha supports single-player gameplay vs AI only
   - All gameplay rules are enforced server-side
-  - Users will not create arbitrarily complex rule systems in MVP
+  - Users will not create arbitrarily complex rule systems in Alpha (No ruleset systems yet)
   - Supabase provides reliable authentication and data access
   - Performance targets are moderate (class-scale usage, not production scale)
+
+### Current system flow
+
+```mermaid
+flowchart TD
+    U[User in Browser] --> UI[Next.js Client UI]
+
+    UI --> RG[Route Guards / Protected Routes]
+    RG --> AUTH[Supabase Auth]
+
+    UI --> CD[Card Detail / Edit Flow]
+    CD --> SA[Server Actions + Validation]
+    SA --> DB[(Supabase Postgres)]
+    SA --> CR[Cache Revalidation]
+    CR --> UI
+
+    UI --> PT[Playtest Page /playtest/[deckId]]
+    PT --> DL[Load Saved Deck + Card Data]
+    DL --> DB
+
+    PT --> ENG[Match Engine / Turn Logic]
+    ENG --> AI[Minimal AI Opponent]
+    AI --> LOG[Shared Action Log]
+    ENG --> LOG
+    LOG --> UI
+
+    DB --> RLS[Row-Level Security]
+    RLS --> DB
+
+    UI --> ST[Supabase Storage]
+
+---
+
+```md
+### Authorization and ownership enforcement
+
+```mermaid
+flowchart TD
+    U[Authenticated User] --> UI[Studio UI]
+    UI --> RG[Next.js Route Guard]
+    RG --> AUTH[Supabase Auth Check]
+
+    UI --> API[Server Action / Query]
+    API --> RLS[Supabase RLS Policy]
+    RLS --> DB[(Games / Cards / Decks)]
+
+    RLS -->|Owner| OK[Allow Read / Update]
+    RLS -->|Not Owner| NF[Return Not Found / Deny Access]
 
 ## Notes for diagrams, images, and rich docs
 - Diagram Key:
