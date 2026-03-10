@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: TBD | Last updated: 2026-03-09 | Status: Complete_
 
 # Developer Setup & Project Conventions
 
@@ -30,10 +30,6 @@ npm install
 - (optional) SUPABASE_SERVICE_ROLE_KEY = Server-only key (server-only if we ever need it)
 
 ## Run locally
-```bash
-# start deps
-TBD
-
 # run app
 npm run dev
 ```
@@ -45,6 +41,5 @@ npm run dev
 
 
 ## Wiki editing workflow (optional but recommended)
-- Decide whether edits happen in GitHub UI or via a local git workflow.
-- If using git locally, clone the wiki repo and push changes to the default branch to publish.
+- Edits should happen via GitHub UI, date should be edited appropriately.
 
