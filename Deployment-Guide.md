@@ -1,4 +1,4 @@
-_Owner: Kelly Ballinger | Last updated: 2026-01-10 | Status: Draft_
+_Owner: Kelly Ballinger | Last updated: 2026-03-09 | Status: Complete_
 
 # Deployment Guide
 
@@ -35,7 +35,7 @@ Optionally:
 
 In Supabase:
 
-* Enable Auth (email magic link)
+* Enable Auth (email magic link, GitHub Auth)
 
 * Create required tables (e.g., games, cards)
 
@@ -106,7 +106,6 @@ In Supabase:
 * Vercel deploys main to Production
 
 ## TBD still
-* Whether staging will be dedicated environment itself, or only previews
 * Whether we will have a custom domain
 * Final list of env variables
 
