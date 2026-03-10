@@ -1,22 +1,22 @@
-_Owner: Jazzmyne Nixon | Last updated: 2026-01-12 | Status: Completed_
+_Owner: Jazzmyne Nixon | Last updated: 2026-03-09 | Status: Completed_
 
 # Handoff, Reflection, and Future Work
 
 > Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
-## Limits of the current build (Milestone 1)
-- Core gameplay loop is not implemented; creation systems exist but there is no complete, playable experience.
-- UI provides minimal feedback and lacks input validation, which can cause unclear or confusing interactions.
-- Visual design is inconsistent and largely unpolished with no set design language.
-- No AI opponent is implemented; all interaction currently is user creation.
+## Limits of the current build (Alpha)
+- Combat system including cost needs to be developed still
+- Error codes could be clearer, could bake in a legitimate sign in system besides GitHub Auth and magic link sign in.
+- Missing UX / UI such as SFX and twinge effects.
+- AI opponent has no combat functions at the moment.
 
 ## If we had two more weeks
-- With additional time, the UI would be refined for clarity, consistency, and improved user feedback.
-- A basic end-to-end gameplay loop would be implemented, including clear game states and win/loss conditions.
+- UI and UX would be developed more before final Alpha release.
+- Combat would be fully implemented and allowed with the AI opponent.
 - A simple rule-based AI opponent would be added to enable basic single-player gameplay.
 
 ## Tips for the next team
-- Start with: [Home](<Home>) and [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
-- Review: [Decision Log (short design notes)](<Decision Log (short design notes)>) and [Risk Register & Mitigations](<Risk Register & Mitigations>)
-- Use: [Demo Scripts](<Demo Scripts>) as acceptance checks
+- Develop incrementally. Develop small gameplay functions, test, and then iterate. Do not do too much in one PR.
+- Sketch out a clear gameplay loop as soon as possible, so development goes much quicker.
+- Ensure that your providers, such as Supabase, do not have extreme rate limiting on basic actions.
 
