@@ -99,9 +99,8 @@ flowchart TD
 
     UI --> ST[Supabase Storage]
 
----
+```
 
-```md
 ### Authorization and ownership enforcement
 
 ```mermaid
