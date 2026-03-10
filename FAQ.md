@@ -1,4 +1,4 @@
-_Owner: Kelly Ballinger | Last updated: 2026-01-10 | Status: Draft_
+_Owner: Kelly Ballinger | Last updated: 2026-03-09 | Status: Draft_
 
 # FAQ
 
@@ -7,22 +7,13 @@ The beginnings of a knowledge base; keep answers short and link to deeper pages.
 
 ## Questions
 Q1: How complex will the rules engine be in the MVP?
-- A: The MVP will allow a simple, structured ruleset with turn order, drawing cards, plating
-cards, basic combat, and win conditions. More advanced mechanics like triggered
-abilities, stacking effects, or even multiphase sequences will be looked at for future
-stretch goals.
+- A: The Alpha will allow a simple, reliable workflow alongside the AI opponents. The current ruleset includes a maximum limit for decks, and then the actual playing, dismissal and drawing of cards and seeing the AI participate the same via the high level action log.
 
 Q2: Can users create their own custom rule systems?
-- A: In the MVP, no. Users can slightly adjust fundamental settings like starting health,
-deck size, copy limits, etc. but deeper rule customization is restricted to maintain
-stability. Future versions might introduce a more dynamic rule system or scripting-based
-rules system.
+- A: In the Alpha, no. Not at the moment. Further and deeper game creation customization is going to be developed upon as development continues.
 
 Q3: How will AI opponents work?
-- A: The AI opponents in the MVP will use a simple heuristic based approach that will
-evaluate the available plays, choose legal actions, and follow basic attack and defense
-priorities. The focus here is functionality, not competitive strategy. More advanced AI
-behavior might be introduced in later stretch goals.
+- A: The AI in the Alpha release works by using a mirrored deck, the same as you are using. The AI calls the same functions the user can call, either attempting to play a card on their battlefield or draw a new card. You can see these actions via the action log, as well as the visible updates on the AI's battlefield.
 
 Q4: Are image uploads supported for cards and game covers?
 - A: Yes, users can upload images that are stored using Supabase Storage. These
