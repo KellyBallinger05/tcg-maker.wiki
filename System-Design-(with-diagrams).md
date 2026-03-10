@@ -85,7 +85,7 @@ flowchart TD
     SA --> CR[Cache Revalidation]
     CR --> UI
 
-    UI --> PT[Playtest Page /playtest/[deckId]]
+    UI --> PT["Playtest Page: /playtest/{deckId}"]
     PT --> DL[Load Saved Deck + Card Data]
     DL --> DB
 
@@ -95,8 +95,7 @@ flowchart TD
     ENG --> LOG
     LOG --> UI
 
-    DB --> RLS[Row-Level Security]
-    RLS --> DB
+    API_RLS[Row-Level Security] --> DB
 
     UI --> ST[Supabase Storage]
 
