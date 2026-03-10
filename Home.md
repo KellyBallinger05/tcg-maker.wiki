@@ -44,12 +44,16 @@ This wiki is the **single source of truth** for the project. Keep this Home page
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
   - Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
-## Recommended pages (choose 3 or more)
+## Recommended pages
 - [Deployment Guide](<Deployment Guide>) – prod/staging setup, environment variables, provisioning steps.
 - [User Guide](<User Guide>) – user guide and walkthrough.
 - [FAQ](<FAQ>) – The beginnings of a knowledge base.
 
 ## Demo checklist (definition of success)
-- [ ] TBD
-- [ ] TBD
-- [ ] TBD
+- [x] User can sign in and access protected studio pages
+- [x] User can create, view or edit a card without errors
+- [x] Saved deck loads correctly in playtest page
+- [x] Player can complete core actions such as playing a card and ending a turn
+- [x] AI opponent takes a valid turn with basic draw and play behavior
+- [x] Action log correctly updates during gameplay
+- [x] Match runs end to end without crashes or broken routes
