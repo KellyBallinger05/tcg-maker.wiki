@@ -2,6 +2,8 @@ _Owner: Kelly Ballinger | Last updated: 2026-03-09| Status: Draft_
 
 # User Guide
 
+For your convenience, here is a linked user guide document that is comprehensive.
+
 [User Guide.pdf](https://github.com/user-attachments/files/25856732/User.Guide.pdf)
 
 ## Purpose
